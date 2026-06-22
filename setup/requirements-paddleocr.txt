@@ -1,0 +1,6 @@
+# Install in an isolated environment. Paddle dependencies can conflict with VLM stacks.
+-r requirements-server.txt
+paddlepaddle-gpu==3.0.0
+paddleocr==2.9.1
+opencv-python-headless==4.10.0.84
+numpy==1.26.4

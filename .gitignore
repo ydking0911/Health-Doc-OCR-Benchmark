@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venvs/
+.env
+infra/gcp.env
+data/
+results/
+benchmark_artifacts/
+*.pyc
+*.pyo
+*.png
+!report/*.png

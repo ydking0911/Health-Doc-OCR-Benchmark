@@ -1,0 +1,10 @@
+# Install in an isolated environment for dots.ocr/VLM serving.
+-r requirements-server.txt
+torch
+torchvision
+transformers==4.47.1
+accelerate==1.2.1
+sentencepiece==0.2.0
+pillow==11.0.0
+protobuf==5.29.2
+qwen-vl-utils

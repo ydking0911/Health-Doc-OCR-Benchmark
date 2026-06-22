@@ -1,0 +1,11 @@
+# Install in an isolated environment for GLM-OCR/VLM serving.
+# Compatible with Qwen2-VL and similar image-text-to-text models.
+-r requirements-server.txt
+torch>=2.3
+torchvision>=0.18
+transformers>=4.47.0
+accelerate>=1.2.0
+sentencepiece>=0.2.0
+pillow>=10.0.0
+protobuf>=5.0.0
+qwen-vl-utils

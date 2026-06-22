@@ -1,0 +1,17 @@
+{
+  "documents": [
+    {
+      "document_id": "synthetic-001",
+      "image_path": "synthetic-001.txt",
+      "fields": {
+        "fasting_glucose": {"value": 105, "unit": "mg/dL"},
+        "systolic_bp": {"value": 118, "unit": "mmHg"},
+        "diastolic_bp": {"value": 76, "unit": "mmHg"},
+        "bmi": {"value": 24.2, "unit": "kg/m2"},
+        "ast": {"value": 22, "unit": "U/L"},
+        "alt": {"value": 25, "unit": "U/L"},
+        "egfr": {"value": 91, "unit": "mL/min/1.73m2"}
+      }
+    }
+  ]
+}
